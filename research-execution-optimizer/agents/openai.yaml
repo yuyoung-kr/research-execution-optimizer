@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Execution Optimizer"
+  short_description: "Autonomous research and engineering with verified deliverables"
+  default_prompt: "Apply REO V2.1 in Maximum Autonomy Mode. Execute the current task directly within its approved scope; deliver verified results and material remaining issues."
