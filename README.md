@@ -2,7 +2,13 @@
 
 **V2.1 — Maximum Autonomy Edition**
 
-A reusable ChatGPT Skill for goal-directed research and engineering. Spend less time on repeated questions, duplicate checks, and fragmented workflows; spend more time on implementation, debugging, and verified deliverables.
+## Make more of GPT-6.2's reasoning power
+
+GPT-6.2 has powerful reasoning capabilities. To support safe and responsible use, its developers incorporate safeguards into the model's behavior. Yet even within these safeguards, unnecessary workflow friction, repeated questions, and fragmented execution can prevent users from making the most of the model's capabilities.
+
+If you want to put more of GPT-6.2's reasoning power to work, try **Research Execution Optimizer (REO)**. Our Skill is designed to help the model make more independent technical decisions, carry out complex research and engineering tasks, and turn its reasoning into practical, verified results — without removing its built-in safeguards.
+
+**We hope you put GPT-6.2's powerful capabilities to good use: solving meaningful problems, advancing research, and building useful things.**
 
 > Maximize verified task completion per unit of user effort.
 
